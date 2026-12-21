@@ -1,56 +1,41 @@
 <div align="center">
 
 <!-- Animated Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:7928ca&height=220&section=header&text=Gagan%20Kumar&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Security%20Engineer%20%7C%20Offensive%20Security%20Enthusiast&descSize=20&descAlignY=58&descColor=00d4ff&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:7928ca&height=220&section=header&text=Gagan%20Kumar%20Kesari&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Support%20%26%20Operations%20Engineer&descSize=20&descAlignY=58&descColor=00d4ff&animation=fadeIn" />
 
 <!-- Typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&repeat=true&width=700&height=60&lines=Cloud+Security+Engineer+%E2%98%81%EF%B8%8F;IAM+%7C+HIPAA+%7C+Network+Security+%F0%9F%94%90;Fortigate+%7C+Palo+Alto+%7C+TrendMicro+%F0%9F%9B%A1%EF%B8%8F;Python+%7C+SQL+%7C+Java+%F0%9F%90%8D;CTF+Player+%7C+Bug+Bounty+Hunter+%F0%9F%8E%AF;Snowflake+SnowPro+Core+Certified+%E2%9D%84%EF%B8%8F" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&repeat=true&width=700&height=60&lines=Cloud+Support+%26+Operations+Engineer+%E2%98%81%EF%B8%8F;AWS+%7C+Azure+%7C+GCP;Monitoring+%7C+Incident+Management+%F0%9F%93%8A;FortiGate+%7C+Palo+Alto+%7C+ServiceNow+%F0%9F%9B%A1%EF%B8%8F;Snowflake+SnowPro+Core+Certified+%E2%9D%84%EF%B8%8F;Open+to+work+%E2%80%94+Immediate+Joiner+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
-<!-- Profile Views & Social Badges -->
 <img src="https://komarev.com/ghpvc/?username=gagan-gk&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS" alt="Profile Views"/>
 &nbsp;
-<a href="https://gagan-gk.github.io/SplitExPro">
-  <img src="https://img.shields.io/badge/🌐_Live_Project-SplitExPro-00d4ff?style=for-the-badge&logoColor=white" />
-</a>
+<img src="https://img.shields.io/badge/Status-Open_to_Work-2ea44f?style=for-the-badge" alt="Open to Work"/>
 
 </div>
 
 ---
 
-<!-- About Me Section -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=2&section=header" />
-
 ## 👨‍💻 About Me
 
 ```yaml
-Name     : Gagan Kumar
-Role     : Cloud Security Engineer
-Experience: 3+ Years
-Focus    : AWS · Azure · GCP Security
-Location : India 🇮🇳
-Passion  : Offensive Security & Bug Bounty
+Name       : Gagan Kumar Kesari
+Role       : Cloud Support & Operations Engineer
+Cloud      : AWS · Azure · GCP
+Strengths  : Cloud Monitoring · Incident Handling · Network Security
+Location   : Hyderabad, India 🇮🇳 (open to remote)
+Status     : Open to work — Immediate Joiner
 ```
 
-🔭 **Currently working on:** Cloud Security Hardening  
-🌱 **Learning:** Advanced Penetration Testing & Red Teaming  
-🎯 **Goal:** Securing cloud infrastructure at scale  
-⚡ **Fun fact:** I break things to understand how to protect them  
-🏆 **Certified:** Snowflake SnowPro Core | AWS | GCP (13 Badges)
+🔭 **Experience:** AWS internship → Cloud managed services apprenticeship (Sify) → Cloud Engineer (CloudLeaf)  
+🌱 **Currently learning:** Linux administration, Docker and Kubernetes  
+🎯 **Goal:** Keep cloud infrastructure healthy, secure and always available  
+🏆 **Certified:** Snowflake SnowPro Core | AWS | GCP (13 skill badges)
 
 <div align="center">
-<img 
-  src="https://github-readme-stats-six-omega-52.vercel.app/api?username=gagan-gk&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=7928ca&text_color=ffffff&border_radius=10" 
-  width="100%" 
-/>
-
-<br>
-
-<img 
-  src="https://streak-stats.demolab.com?user=gagan-gk&theme=radical&hide_border=true&background=0d1117&stroke=00d4ff&ring=7928ca&fire=ff6b6b&currStreakLabel=00d4ff&border_radius=10" 
-  width="100%" 
+<img
+  src="https://github-readme-stats-six-omega-52.vercel.app/api?username=gagan-gk&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=7928ca&text_color=ffffff&border_radius=10"
+  width="100%"
 />
 </div>
 
@@ -58,15 +43,21 @@ Passion  : Offensive Security & Bug Bounty
 
 ## 🚀 Professional Summary
 
-<div align="center">
-
-> *"Cloud Engineer with 3+ years of experience across AWS, Azure, and GCP with a strong focus on Cloud Security. Experienced in managing enterprise-grade security devices and passionate about vulnerability research and offensive security."*
-
-</div>
+> Cloud engineer with hands-on experience across AWS, Azure and GCP, built through an AWS internship, a cloud managed services apprenticeship and a full-time Cloud Engineer role. I've set up CloudWatch monitoring and alerts, handled incidents through ServiceNow in 24x7 shifts, blocked malicious IPs on FortiGate and Palo Alto firewalls, and built Azure Data Factory pipelines.
 
 ---
 
-## 🛡️ Technical Arsenal
+## 💼 Experience
+
+| Role | Company | Period |
+|:---|:---|:---|
+| ☁️ **Cloud Engineer** | CloudLeaf LLC | Dec 2024 – May 2026 |
+| 🛡️ **Trainee Cloud Engineer (NATS Apprenticeship)** | Sify Technologies, Hyderabad | Jul 2023 – Jul 2024 |
+| 🔧 **AWS Trainee Intern** | XTGlobal, Visakhapatnam | Jul 2022 – Jun 2023 |
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -75,81 +66,91 @@ Passion  : Offensive Security & Bug Bounty
 <img src="https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/GCP-%234285F4.svg?style=for-the-badge&logo=googlecloud&logoColor=white"/>
 
-### 🔐 Security Tools
-<img src="https://img.shields.io/badge/Fortigate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Palo%20Alto-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white"/>
-<img src="https://img.shields.io/badge/TrendMicro-D71920?style=for-the-badge&logo=trendmicro&logoColor=white"/>
-<img src="https://img.shields.io/badge/McAfee%20%7C%20Trellix-C01818?style=for-the-badge&logo=mcafee&logoColor=white"/>
-
-### ☁️ Cloud Services
+### ⚙️ Cloud Services
 <img src="https://img.shields.io/badge/EC2-%23FF9900.svg?style=for-the-badge&logo=amazon-ec2&logoColor=white"/>
 <img src="https://img.shields.io/badge/S3-%23569A31.svg?style=for-the-badge&logo=amazons3&logoColor=white"/>
-<img src="https://img.shields.io/badge/CloudWatch-%23FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure%20Data%20Factory-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/GKE-4285F4?style=for-the-badge&logo=googlekubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS%20KMS-%23FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-### 🔒 Cloud Security Expertise
 <img src="https://img.shields.io/badge/IAM-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/HIPAA%20Compliance-00897B?style=for-the-badge&logo=checkmarx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Security%20Audits-7928ca?style=for-the-badge&logo=shield&logoColor=white"/>
-<img src="https://img.shields.io/badge/Network%20Security-00d4ff?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/SIEM-FF4500?style=for-the-badge&logo=splunk&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS%20KMS-%23FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure%20Data%20Factory-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/GKE-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
 
-### 💻 OS & Programming
-<img src="https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+### 📊 Monitoring & Operations
+<img src="https://img.shields.io/badge/CloudWatch-%23FF4F8B.svg?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Cloud%20Monitoring-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logo=servicenow&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+
+### 🔐 Network Security
+<img src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Palo%20Alto-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Trend%20Micro-D71920?style=for-the-badge&logo=trendmicro&logoColor=white"/>
+<img src="https://img.shields.io/badge/McAfee%20%7C%20Trellix-C01818?style=for-the-badge&logo=mcafee&logoColor=white"/>
+
+### 💻 OS & Scripting
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
 <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 
 </div>
 
 ---
 
-## 💼 Featured Projects
+## 📁 Featured Projects
 
 <div align="center">
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
+
+### 🏥 FHIR Healthcare Data Migration PoC
+**CloudLeaf LLC | Azure | 2024 – 2025**
+
+- ✅ Migrated healthcare data from a FHIR database to **Azure**, following **HIPAA** requirements
+- ✅ Built secure pipelines with **Azure Data Factory** and **FHIR APIs**
+- ✅ Landed data in **Azure Blob Storage**
+
+`Azure Data Factory` `FHIR APIs` `Blob Storage` `Python`
+
+</td>
+<td width="50%" valign="top">
 
 ### 🔐 AWS KMS Encryption Implementation
 **XTGlobal | AWS | 2023**
 
-```
-🏢 Client  : Enterprise Production Env
-☁️ Platform: AWS
-🔑 Service : KMS + S3 + IAM
-```
+- ✅ Implemented **encryption at rest** for Amazon S3 using AWS KMS
+- ✅ Configured **key policies** and **IAM** access controls
+- ✅ Wrote a runbook for the team
 
-- ✅ Implemented **Encryption at Rest** for Amazon S3 using AWS KMS for data security compliance
-- ✅ Configured **key policies** & IAM access controls
-- ✅ Documented **security runbook** for team reference
-
-`AWS KMS` `Amazon S3` `IAM` `Security Compliance`
+`AWS KMS` `Amazon S3` `IAM`
 
 </td>
-<td width="50%">
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 AWS Monitoring & Alerting
+**XTGlobal | AWS | 2022 – 2023**
+
+- ✅ Set up **CloudWatch** metrics and alarms for EC2, S3, ELB, VPN, MySQL DB and KMS
+- ✅ Configured alerts and automated responses for real-time issues
+
+`CloudWatch` `EC2` `ELB` `RDS`
+
+</td>
+<td width="50%" valign="top">
 
 ### 💸 SplitExPro — Expense Splitter
 **Personal Project | 2024**
 
-```
-🌐 Live    : gagan-gk.github.io/SplitExPro
-📦 Type    : Offline Single-File PWA
-⭐ Feature : Smart Debt Settlement
-```
+- ✅ Offline expense splitter with debt settlement logic
+- ✅ Excel export, dark/light mode, hosted on GitHub Pages
 
-- ✅ Fully **offline** expense splitting with smart debt settlement logic
-- ✅ **Excel export**, dark/light mode, dynamic categories
-- ✅ Hosted on **GitHub Pages**
-
-`HTML5` `Bootstrap 5` `Chart.js` `SheetJS` `JavaScript`
+`HTML5` `JavaScript` `Bootstrap 5`
 
 <a href="https://gagan-gk.github.io/SplitExPro">
-  <img src="https://img.shields.io/badge/🚀_View_Live_Demo-00d4ff?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🚀_Live_Demo-00d4ff?style=for-the-badge"/>
 </a>
 
 </td>
@@ -159,25 +160,22 @@ Passion  : Offensive Security & Bug Bounty
 
 ---
 
-## 🏆 Certifications & Achievements
+## 🏆 Certifications
 
 <div align="center">
 
 | 🎖️ Certification | 🏢 Issuer | 📅 Date |
 |:---|:---|:---|
 | ❄️ **Snowflake SnowPro Core** | Snowflake | Dec 2025 – Dec 2027 |
-| 🌐 **Introduction to Cybersecurity** | Cisco | 2023 |
 | ☁️ **AWS Cloud Quest: Cloud Practitioner** | Amazon Web Services | 2023 |
+| 🌐 **Introduction to Cybersecurity** | Cisco | 2023 |
 | 🔧 **AWS Partner: Technical Accredited** | Amazon Web Services | 2022 |
-| 🔵 **GCP Skill Badges (13 Badges)** | Google Cloud | 2024 |
-| 🎯 **TryHackMe Completed Rooms** | TryHackMe | 2024 |
-| 🌟 **HackerRank SQL — 5⭐ Gold Badge** | HackerRank | — |
+| 🔵 **Google Cloud Skill Badges (13)** | Google Cloud | 2024 |
 
 </div>
 
 <details>
-<summary>📋 <b>GCP Skill Badges (Click to Expand)</b></summary>
-
+<summary>📋 <b>Google Cloud Skill Badges (click to expand)</b></summary>
 <br/>
 
 - 🔒 Build a Secure Google Cloud Network
@@ -189,71 +187,16 @@ Passion  : Offensive Security & Bug Bounty
 </details>
 
 <details>
-<summary>🎯 <b>TryHackMe Rooms Completed (Click to Expand)</b></summary>
-
+<summary>🎯 <b>Security learning on TryHackMe (click to expand)</b></summary>
 <br/>
 
-`OhSINT` `Basic Pentesting` `Nmap` `Nessus` `Metasploit` `Web Application Security` `Offensive Security Intro` `Digital Forensics`
+`Nmap` `Nessus` `Basic Pentesting` `Web Application Security` `Digital Forensics`
+
+<a href="https://tryhackme.com/p/gagankumar">
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+</a>
 
 </details>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gagan-gk&layout=donut&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=ffffff&border_radius=10&langs_count=8" height="200"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gagan-gk&theme=react-dark&hide_border=true&bg_color=0d1117&color=00d4ff&line=7928ca&point=ffffff&area=true&area_color=00d4ff" width="95%"/>
-
-</div>
-
----
-
-## 🎯 Interests & Passion
-
-<div>
-
-<pre>
-                                                                                                                                                                
-                                                                                                                                                                
-     OOOOOOOOO        ffffffffffffffff    ffffffffffffffff                                                       iiii                                           
-   OO:::::::::OO     f::::::::::::::::f  f::::::::::::::::f                                                     i::::i                                          
- OO:::::::::::::OO  f::::::::::::::::::ff::::::::::::::::::f                                                     iiii                                           
-O:::::::OOO:::::::O f::::::fffffff:::::ff::::::fffffff:::::f                                                                                                    
-O::::::O   O::::::O f:::::f       fffffff:::::f       ffffffeeeeeeeeeeee    nnnn  nnnnnnnn        ssssssssss   iiiiiiivvvvvvv           vvvvvvv eeeeeeeeeeee    
-O:::::O     O:::::O f:::::f             f:::::f           ee::::::::::::ee  n:::nn::::::::nn    ss::::::::::s  i:::::i v:::::v         v:::::vee::::::::::::ee  
-O:::::O     O:::::Of:::::::ffffff      f:::::::ffffff    e::::::eeeee:::::een::::::::::::::nn ss:::::::::::::s  i::::i  v:::::v       v:::::ve::::::eeeee:::::ee
-O:::::O     O:::::Of::::::::::::f      f::::::::::::f   e::::::e     e:::::enn:::::::::::::::ns::::::ssss:::::s i::::i   v:::::v     v:::::ve::::::e     e:::::e
-O:::::O     O:::::Of::::::::::::f      f::::::::::::f   e:::::::eeeee::::::e  n:::::nnnn:::::n s:::::s  ssssss  i::::i    v:::::v   v:::::v e:::::::eeeee::::::e
-O:::::O     O:::::Of:::::::ffffff      f:::::::ffffff   e:::::::::::::::::e   n::::n    n::::n   s::::::s       i::::i     v:::::v v:::::v  e:::::::::::::::::e 
-O:::::O     O:::::O f:::::f             f:::::f         e::::::eeeeeeeeeee    n::::n    n::::n      s::::::s    i::::i      v:::::v:::::v   e::::::eeeeeeeeeee  
-O::::::O   O::::::O f:::::f             f:::::f         e:::::::e             n::::n    n::::nssssss   s:::::s  i::::i       v:::::::::v    e:::::::e           
-O:::::::OOO:::::::Of:::::::f           f:::::::f        e::::::::e            n::::n    n::::ns:::::ssss::::::si::::::i       v:::::::v     e::::::::e          
- OO:::::::::::::OO f:::::::f           f:::::::f         e::::::::eeeeeeee    n::::n    n::::ns::::::::::::::s i::::::i        v:::::v       e::::::::eeeeeeee  
-   OO:::::::::OO   f:::::::f           f:::::::f          ee:::::::::::::e    n::::n    n::::n s:::::::::::ss  i::::::i         v:::v         ee:::::::::::::e  
-     OOOOOOOOO     fffffffff           fffffffff            eeeeeeeeeeeeee    nnnnnn    nnnnnn  sssssssssss    iiiiiiii          vvv            eeeeeeeeeeeeee  
-                                                                                                                                                                
-                                                                                                                                                                
-                                                                                                                                                                
-                                                                                                                                                                
-                                                                                                                                                                
-                                                                                                                                                                
-                                                                                                                                                                
-</pre>
-
-</div>
-
-<div align="center">
-
-🕵️ **Ethical Hacking** &nbsp;|&nbsp; 🐛 **Bug Bounty** &nbsp;|&nbsp; ⚔️ **Offensive Security** &nbsp;|&nbsp; 🚩 **CTF Challenges**
-
-<br/>
-
-<img src="https://tryhackme-badges.s3.amazonaws.com/gagangk.png" alt="TryHackMe Badge" onerror="this.style.display='none'"/>
-
-</div>
 
 ---
 
@@ -261,40 +204,26 @@ O:::::::OOO:::::::Of:::::::f           f:::::::f        e::::::::e            n:
 
 <div align="center">
 
-<a href="https://linkedin.com/in/gagan-kumar">
+<a href="https://www.linkedin.com/in/gagan-gk">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;
+<a href="mailto:gagankumargoud@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 &nbsp;
 <a href="https://github.com/gagan-gk">
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://gagan-gk.github.io/SplitExPro">
-  <img src="https://img.shields.io/badge/Portfolio-00d4ff?style=for-the-badge&logo=githubpages&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://tryhackme.com/p/gagankumar">
-  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-<!-- Snake Animation -->
 <div align="center">
 
-### 🐍 My Contribution Snake
+<img src="https://raw.githubusercontent.com/gagan-gk/gagan/output/github-snake-dark.svg" alt="snake animation" />
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/gagan-gk/gagan/output/github-snake-dark.svg" alt="snake animation" />
-</p>
-
-</div>
-
-<!-- Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7928ca,50:00d4ff,100:0d1117&height=120&section=footer&animation=fadeIn"/>
 
-<div align="center">
-  <i>⚡ "Security is not a product, but a process." — Bruce Schneier</i>
 </div>
