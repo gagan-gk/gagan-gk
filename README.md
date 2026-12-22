@@ -32,12 +32,12 @@ Status     : Open to work — Immediate Joiner
 🎯 **Goal:** Keep cloud infrastructure healthy, secure and always available  
 🏆 **Certified:** Snowflake SnowPro Core | AWS | GCP (13 skill badges)
 
-<div align="center">
+<!-- <div align="center">
 <img
   src="https://github-readme-stats-six-omega-52.vercel.app/api?username=gagan-gk&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=7928ca&text_color=ffffff&border_radius=10"
   width="100%"
 />
-</div>
+</div> -->
 
 ---
 
