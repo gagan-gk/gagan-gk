@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:7928ca&height=220&section=header&text=Gagan%20Kumar%20Kesari&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Support%20%26%20Operations%20Engineer&descSize=20&descAlignY=58&descColor=00d4ff&animation=fadeIn" />
+<!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:7928ca&height=220&section=header&text=Gagan%20Kumar%20Kesari&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Support%20%26%20Operations%20Engineer&descSize=20&descAlignY=58&descColor=00d4ff&animation=fadeIn" /> -->
 
 <!-- Typing SVG -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&repeat=true&width=700&height=60&lines=Cloud+Support+%26+Operations+Engineer+%E2%98%81%EF%B8%8F;AWS+%7C+Azure+%7C+GCP;Monitoring+%7C+Incident+Management+%F0%9F%93%8A;FortiGate+%7C+Palo+Alto+%7C+ServiceNow+%F0%9F%9B%A1%EF%B8%8F;Snowflake+SnowPro+Core+Certified+%E2%9D%84%EF%B8%8F;Open+to+work+%E2%80%94+Immediate+Joiner+%F0%9F%9A%80" alt="Typing SVG" />
